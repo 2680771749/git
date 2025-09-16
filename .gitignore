@@ -1,0 +1,64 @@
+# Unity项目标准.gitignore文件
+
+# 超过GitHub大小限制的文件
+Assets/TextMesh Pro/Resources/Fonts & Materials/STXIHEI SDF.asset
+
+# Unity生成的文件和文件夹
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# MemoryCaptures可以获取大量内存转储
+[Mm]emoryCaptures/
+
+# Asset meta data应该只在项目文件夹内被忽略
+!/[Aa]ssets/**/*.meta
+
+# 取消对Asset Store工具插件的忽略
+!/[Aa]ssets/AssetStoreTools*
+
+# 自动生成的Visual Studio/Rider/MonoDevelop项目文件
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D生成的meta文件
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D生成的崩溃报告
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Crashlytics生成的文件
+crashlytics-build.properties
+
+# Packed Addressables
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# 临时自动生成的Android Assets
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
